@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pose With Pride</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" 
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" 
+      rel="stylesheet">
+
+
+</head>
+
+<body>
+  <div class="bg-shape shape-1"></div>
+  <div class="bg-shape shape-2"></div>
+  <div class="bg-shape shape-3"></div>
+  <div class="bg-animated" aria-hidden="true"></div>
+
+  <div class="wrapper">
+    <header class="site-header">
+      <img id="brandLogo" src="(1) Bicol University Symbiosis.png"/>
+    </header>
+
+    <main class="hero-section">
+
+      <div class="hero-left">
+
+        <div class="logo-row">
+          
+        </div>
+
+        <div class="tag">
+           BU SYMBIOSIS • PRIDE MONTH 2026
+        </div>
+
+        <h1>
+          POSE<br>
+          WITH<br>
+          <span>PRIDE</span>
+        </h1>
+
+        <p class="hero-text">
+          Capture your true colors. Come as you are, strike a pose, and celebrate your authentic self.
+        </p>
+
+      </div>
+
+<div class="hero-right">
+  <div class="camera-container">
+
+  <div class="camera-panel">
+
+    <div class="camera-overlay">
+
+      <div class="rec-row">
+        <span class="rec-dot"></span>
+        <span class="rec-text">REC</span>
+      </div>
+
+      <p class="camera-hint">Get ready to strike your best pose!</p>
+
+      <div id="countdown" class="countdown"></div>
+
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+      
+      <button id="captureButton" class="shutter-btn" disabled aria-label="">
+        <span class="shutter-inner"></span>
+      </button>
+    </div>
+
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+
+  </div>
+
+    
+
+
+
+
+
+
+
+
+  <div class="photostrip-preview">
+
+    <div class="strip-card">
+       <div class="strip-frame-bg" id="stripFrameBg"></div>
+      <div class="strip-photo" id="photo1"></div>
+      <div class="strip-photo" id="photo2"></div>
+      <div class="strip-photo" id="photo3"></div>
+
+    </div>
+
+  </div>
+
+  <div class="controls">
+
+    <button id="startButton">
+      Start Camera
+    </button>
+
+
+    <button id="downloadButton" disabled>
+      Download Strip
+    </button>
+
+    <button id="resetButton" style="display:none;">
+      Start Over
+    </button>
+
+  </div>
+
+<div class="frames-panel">
+  <h3>Choose a Frame</h3>
+  <div class="frames-list">
+
+  <div class="frame-option active" data-frame="none">
+    <div class="frame-thumb-strip frame-thumb--classic">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Classic</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame1.png">
+    <div class="frame-thumb-strip frame-thumb--frame1">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 1</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame2.png">
+    <div class="frame-thumb-strip frame-thumb--frame2">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 2</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame3.png">
+    <div class="frame-thumb-strip frame-thumb--frame3">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 3</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame4.png">
+    <div class="frame-thumb-strip frame-thumb--frame4">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 4</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame5.png">
+    <div class="frame-thumb-strip frame-thumb--frame5">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 5</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame6.png">
+    <div class="frame-thumb-strip frame-thumb--frame6">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 6</span>
+    </div>
+  </div>
+
+  <div class="frame-option" data-frame="frames/Frame7.png">
+    <div class="frame-thumb-strip frame-thumb--frame7">
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <div class="fts-slot"></div>
+      <span class="fts-label">Frame 7</span>
+    </div>
+  </div>
+
+</div>
+
+  </div>
+  <small class="frames-hint">Which frame best captures your Pride spirit?</small>
+</div>
+
+</div>
+
+
+
+
+
+
+    </main>
+    <section class="about-section">
+
+      <div class="about-card">
+
+        <h2>About Pose With Pride</h2>
+
+        <p>
+          Pose With Pride is a digital photobooth experience created by BU Symbiosis to celebrate Pride Month 2026. It invites everyone to express themselves freely and joyfully, capturing the vibrant spirit of the LGBTQ+ community. You belong here!
+
+  
+        </p>
+
+      </div>
+
+      <div class="about-card">
+
+        <h2>How It Works</h2>
+
+        <p>
+        Start your camera, pick a frame, capture three photos, and download your 
+         personalized Pride Month keepsake.
+        </p>
+
+       </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+  <div class="pride-lines"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.halo.min.js"></script>
+
+
+<div id="vanta-bg"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    VANTA.BIRDS({
+      el: "#vanta-bg", // This must match the ID in your HTML
+      mouseControls: true,
+      touchControls: true,
+      gyroControls: false,
+      minHeight: 200.00,
+      minWidth: 200.00,
+      scale: 1.00,
+      scaleMobile: 1.00,
+      backgroundColor: 0xfdfdfd, // Matches your light theme
+      color1: 0xff6a6a,          // Pride Red
+      color2: 0xffb86c,          // Pride Orange
+      birdSize: 1.50,
+      wingSpan: 20.00
+    });
+  });
+</script>
+
+<div class="watermark">©2026 Kist Chealsea Ojano</div>
+
+<div class="frame-credits">
+  Frames designed by John Kenneth Bristol 
+  and Ace bedis
+</div>
+
+
+</body>
+</html>
